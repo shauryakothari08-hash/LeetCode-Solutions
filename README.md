@@ -1,2 +1,36 @@
-# LeetCode-Solutions
-My daily journey of solving Data Structures and Algorithms problems on LeetCode. Documenting solutions, improving problem-solving skills, and mastering efficient algorithms using C++.
+DSA Journey – LeetCode Solutions
+
+Welcome to my Data Structures and Algorithms journey!
+
+This repository contains my solutions to LeetCode problems, written primarily in **C++**.
+
+## 🎯 Goals
+- Strengthen problem-solving skills.
+- Master Data Structures and Algorithms.
+- Learn optimal approaches and time complexity.
+- Prepare for coding interviews and placements.
+
+## 🛠️ Language
+- C++
+
+## 📚 Topics Covered
+- Arrays
+- Strings
+- Linked Lists
+- Stacks & Queues
+- Trees & Binary Search Trees
+- Graphs
+- Heaps
+- Dynamic Programming
+- Recursion & Backtracking
+
+## 📈 Progress
+Solutions are added regularly as I solve new problems.
+
+## 💡 My Approach
+I aim to understand each problem, explore different approaches, and improve my solutions for better time and space complexity.
+
+---
+
+**One problem at a time. One step closer to mastery.** 💻
+
