@@ -34,3 +34,15 @@ I aim to understand each problem, explore different approaches, and improve my s
 
 **One problem at a time. One step closer to mastery.** 💻
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+<!---LeetCode Topics End-->
