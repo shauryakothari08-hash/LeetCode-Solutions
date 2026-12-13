@@ -57,6 +57,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
