@@ -44,6 +44,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -91,6 +92,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,4 +115,12 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
