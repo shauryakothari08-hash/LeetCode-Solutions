@@ -2,19 +2,9 @@ class Solution {
 public:
     vector<bool> kidsWithCandies(vector<int>& candies, int extraCandies) {
         vector<bool>ans;
-        int maxc=candies[0];
-         for(int i = 0; i < candies.size(); i++) {
-            if(candies[i] > maxc) {
-                maxc = candies[i];
-            }
-        }
+        int maxc = *max_element(candies.begin(), candies.end());
         for(int i = 0; i < candies.size(); i++) {
-            if(candies[i] + extraCandies >= maxc) {
-                ans.push_back(true);
-            }
-            else {
-                ans.push_back(false);
-            }
+            ans.push_back(candies[i] + extraCandies >= maxc);
         }
         return ans;
     }
