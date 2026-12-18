@@ -44,6 +44,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -112,6 +113,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -119,6 +121,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
