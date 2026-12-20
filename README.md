@@ -95,6 +95,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0155-min-stack](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0155-min-stack/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -142,4 +143,8 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0724-find-pivot-index/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0155-min-stack](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0155-min-stack/) | Medium |
 <!---LeetCode Topics End-->
