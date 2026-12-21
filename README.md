@@ -45,6 +45,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0027-remove-element](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0027-remove-element/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0682-baseball-game](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0724-find-pivot-index/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
@@ -77,6 +78,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
+| [0682-baseball-game](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -99,6 +101,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0155-min-stack](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0682-baseball-game](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
