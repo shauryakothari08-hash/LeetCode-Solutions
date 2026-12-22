@@ -59,6 +59,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0001-two-sum](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0141-linked-list-cycle](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -75,6 +76,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -123,6 +125,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -141,6 +144,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -165,4 +169,8 @@ I aim to understand each problem, explore different approaches, and improve my s
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
