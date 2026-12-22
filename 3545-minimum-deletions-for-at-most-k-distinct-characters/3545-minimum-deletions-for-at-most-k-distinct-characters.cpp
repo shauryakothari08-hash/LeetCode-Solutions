@@ -1,4 +1,4 @@
-class Solution {
+class Solution{
 public:
     int minDeletion(string s, int k) {
         unordered_map<char,int>mp;
@@ -11,9 +11,8 @@ public:
         }
         sort(v.begin(),v.end());
         int ans=0;
-        while(v.size()>k){
-            ans+=v[0];
-            v.erase(v.begin());
+        for (int i = 0; i < v.size() - k&&v.size()>k; i++) {
+            ans+=v[i];
         }
         return ans;
     }
