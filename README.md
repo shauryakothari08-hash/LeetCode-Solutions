@@ -71,6 +71,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0412-fizz-buzz](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
+| [0844-backspace-string-compare](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -79,6 +80,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
+| [0844-backspace-string-compare](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -102,6 +104,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0225-implement-stack-using-queues](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0682-baseball-game](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
+| [0844-backspace-string-compare](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
@@ -127,6 +130,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0027-remove-element/) | Easy |
 | [0141-linked-list-cycle](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
+| [0844-backspace-string-compare](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Floyd's Cycle Finding Algorithm
