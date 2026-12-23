@@ -77,6 +77,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -84,6 +85,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0412-fizz-buzz](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -110,6 +112,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0844-backspace-string-compare](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
