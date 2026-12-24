@@ -67,6 +67,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0263-ugly-number](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0263-ugly-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0412-fizz-buzz](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String
@@ -185,4 +186,8 @@ I aim to understand each problem, explore different approaches, and improve my s
 | ------- | ------- |
 | [0503-next-greater-element-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
