@@ -70,6 +70,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0231-power-of-two](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0263-ugly-number](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0263-ugly-number/) | Easy |
 | [0319-bulb-switcher](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0412-fizz-buzz](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
@@ -103,6 +104,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0231-power-of-two](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -199,4 +201,8 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
