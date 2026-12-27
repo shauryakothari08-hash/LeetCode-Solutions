@@ -43,6 +43,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0001-two-sum](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0027-remove-element/) | Easy |
+| [0066-plus-one](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
@@ -69,6 +70,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0066-plus-one](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0231-power-of-two](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0263-ugly-number](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0263-ugly-number/) | Easy |
