@@ -48,6 +48,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0605-can-place-flowers](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [0682-baseball-game](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0724-find-pivot-index/) | Easy |
 | [0735-asteroid-collision](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
@@ -148,6 +149,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0605-can-place-flowers](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
