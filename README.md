@@ -50,6 +50,7 @@ I aim to understand each problem, explore different approaches, and improve my s
 | [0503-next-greater-element-ii](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0605-can-place-flowers](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [0682-baseball-game](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
+| [0704-binary-search](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0724-find-pivot-index/) | Easy |
 | [0735-asteroid-collision](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
@@ -217,4 +218,8 @@ I aim to understand each problem, explore different approaches, and improve my s
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0704-binary-search](https://github.com/shauryakothari08-hash/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
